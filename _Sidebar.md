@@ -1,4 +1,5 @@
 - [[Home]]
+- [[TypeScript Website Translation Process]]
 - [[Screens]]
   - [Folder Selector](https://github.com/Ascor8522/TypeScript-Website-Translator/wiki/Screens-Folder-Selector)
   - [Dashboard](https://github.com/Ascor8522/TypeScript-Website-Translator/wiki/Screens-Dashboard)
