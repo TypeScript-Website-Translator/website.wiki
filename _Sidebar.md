@@ -1,0 +1,6 @@
+- [[Home]]
+- [[Screens]]
+  - [Folder Selector](https://github.com/Ascor8522/TypeScript-Website-Translator/wiki/Screens-Folder-Selector)
+  - [Dashboard](https://github.com/Ascor8522/TypeScript-Website-Translator/wiki/Screens-Dashboard)
+  - [Editor](https://github.com/Ascor8522/TypeScript-Website-Translator/wiki/Screens-Editor)
+  - [Glossary Editor](https://github.com/Ascor8522/TypeScript-Website-Translator/wiki/Screens-Glossary-Editor)
